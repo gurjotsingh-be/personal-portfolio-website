@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Gurjot Singh - Portfolio{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>GURJOT SINGH</h1>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="{{ url_for('summary') }}">Summary</a></li>
+                <li><a href="{{ url_for('education') }}">Education</a></li>
+                <li><a href="{{ url_for('internship') }}">Internship</a></li>
+                <li><a href="{{ url_for('projects') }}">Projects</a></li>
+                <li><a href="{{ url_for('skills') }}">Skills</a></li>
+                <li><a href="{{ url_for('contact') }}">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <div class="social-link">
+            <a href="https://github.com/gurjotsingh-be" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://gitlab.com/gurjotsingh-be" target="_blank"><i class="fab fa-gitlab"></i></a>
+            <a href="https://bitbucket.org/gurjotsingh-be/workspace/repositories/" target="_blank"><i class="fab fa-bitbucket"></i></a>
+            <a href="https://www.linkedin.com/in/gurjotsingh-be" target="_blank"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <p style="margin-top: 2rem; color: #666;">© 2025 Gurjot Singh. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - Gurjot Singh{% endblock %}
+
+{% block content %}
+<section id="contact" class="fade-in">
+    <div class="container">
+        <h2>CONTACT</h2>
+        <p style="text-align: center;">Let's connect and discuss opportunities!</p>
+        
+        <div class="contact-info" style="margin-top: 1rem;">
+            <a href="mailto:gurjotsingh.2026@proton.me" class="contact-item">
+                gurjotsingh.2026@proton.me
+            </a>
+        </div>
+
+        <div class="resume-link">
+            <a href="{{ url_for('static', filename='files/Resume.pdf') }}" target="_blank">
+                <img src="{{ url_for('static', filename='images/resume-icon.png') }}" alt="Resume Icon">
+                View Resume
+            </a>
+        </div>
+    </div>
+</section>
+{% endblock %}
